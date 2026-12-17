@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Basic Mechanics - ME 161 | Home</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <nav class="navbar">
+    <a href="index.html" class="logo">⚙️ ME 161 Mechanics</a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="past-questions.html">Past Questions</a></li>
+    </ul>
+    <button id="themeToggle">🌙 Dark Mode</button>
+  </nav>
+  <div class="hero">
+    <h1>Basic Mechanics - ME 161</h1>
+    <p>Notes, Slides, Past Questions & Quiz - For every ME 161 student</p>
+    <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=800" alt="Engineering student studying mechanics with tools and notes" width="100%">
+  </div>
+</header>
+
+<main>
+  <section class="card" id="notes">
+    <h2>📖 Study Notes</h2>
+    <div class="grid">
+      <div class="note-box">
+        <img src="https://images.unsplash.com/photo-1509228468518-180dd4864904?w=400" alt="Maths formulas and vectors written on a board">
+        <h3>1. Fundamentals</h3>
+        <p>Force is a push or pull. It is a vector.</p>
+        <p><b>Speed = Distance ÷ Time</b><br>100m in 10s = 10 m/s</p>
+      </div>
+      <div class="note-box">
+        <h3>2. Statics of Particles</h3>
+        <p>Equilibrium: Sum of forces = 0. Object stays still.</p>
+      </div>
+      <div class="note-box">
+        <h3>3. Statics of Rigid Bodies</h3>
+        <p><b>Moment = Force × Distance</b><br>10N at 2m = 20 Nm</p>
+      </div>
+      <div class="note-box">
+        <h3>4. Trusses</h3>
+        <p>Method of Joints: At each joint, Sum X = 0, Sum Y = 0.</p>
+      </div>
+      <div class="note-box">
+        <h3>5. Friction</h3>
+        <p><b>F = μ × N</b><br>μ=0.5, N=20N → F=10N</p>
+      </div>
+      <div class="note-box">
+        <h3>6. Centroid</h3>
+        <p>Centroid = centre of a shape. For rectangle, it's in the middle.</p>
+      </div>
+    </div>
+
+    <h3>📄 Lecture Slides</h3>
+    <div class="btn-group">
+      <a class="btn" href="lecture1.pdf" target="_blank">Lecture 1</a>
+      <a class="btn" href="lecture2.pdf" target="_blank">Lecture 2</a>
+      <a class="btn" href="lecture3.pdf" target="_blank">Lecture 3</a>
+      <a class="btn" href="lecture4.pdf" target="_blank">Lecture 4</a>
+      <a class="btn" href="lecture5.pdf" target="_blank">Lecture 5</a>
+    </div>
+  </section>
+
+  <section class="card" id="quiz">
+    <h2>🧠 Quiz - 5 Questions</h2>
+    <form id="quizForm">
+      <p><b>Q1:</b> 100m in 10s. Speed?</p>
+      <label><input type="radio" name="q1" value="10"> 10 m/s</label>
+      <label><input type="radio" name="q1" value="100"> 100 m/s</label>
+
+      <p><b>Q2:</b> 10N at 2m. Moment?</p>
+      <label><input type="radio" name="q2" value="20"> 20 Nm</label>
+      <label><input type="radio" name="q2" value="5"> 5 Nm</label>
+
+      <p><b>Q3:</b> μ=0.5, N=20N. Friction?</p>
+      <label><input type="radio" name="q3" value="10"> 10N</label>
+      <label><input type="radio" name="q3" value="40"> 40N</label>
+
+      <p><b>Q4:</b> Which is a vector?</p>
+      <label><input type="radio" name="q4" value="Force"> Force - 10N East</label>
+      <label><input type="radio" name="q4" value="Mass"> Mass - 5kg</label>
+
+      <p><b>Q5:</b> In equilibrium, sum of forces = ?</p>
+      <label><input type="radio" name="q5" value="0"> 0</label>
+      <label><input type="radio" name="q5" value="100"> 100</label>
+
+      <br><br><button type="button" class="btn" onclick="checkQuiz()">Submit Quiz</button>
+      <h3 id="result"></h3>
+      <p id="message"></p>
+    </form>
+  </section>
+
+  <section class="card" id="feedback">
+    <h2>💬 Ask a Question / Feedback Form</h2>
+    <form id="contactForm">
+      <label for="name">Your Name:</label>
+      <input type="text" id="name" name="name" placeholder="e.g. Kwame" required>
+
+      <label for="email">Your Email:</label>
+      <input type="email" id="email" name="email" placeholder="e.g. kwame@gmail.com" required>
+
+      <label for="topic">Topic:</label>
+      <select id="topic" name="topic">
+        <option value="friction">Friction</option>
+        <option value="trusses">Trusses</option>
+        <option value="moment">Moment</option>
+        <option value="other">Other</option>
+      </select>
+
+      <label for="msg">Your Question:</label>
+      <textarea id="msg" name="msg" rows="4" placeholder="Type your question here..." required></textarea>
+
+      <button type="submit" class="btn">Send Question</button>
+      <p id="formResult"></p>
+    </form>
+  </section>
+</main>
+
+<footer><p>© 2026 Basic Mechanics ME 161 - StudyHUB | <a href="past-questions.html">Go to Past Questions →</a></p></footer>
+<script src="script.js"></script>
+</body>
+</html>

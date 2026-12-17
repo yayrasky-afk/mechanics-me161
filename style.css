@@ -1,0 +1,36 @@
+* { box-sizing: border-box; }
+body { font-family: Arial, sans-serif; margin: 0; background: #f4f4f4; color: #222; }
+header { background: #0d5c3f; color: white; }
+.navbar { display: flex; justify-content: space-between; align-items: center; padding: 15px 20px; flex-wrap: wrap; }
+.logo { color: white; text-decoration: none; font-weight: bold; font-size: 1.2rem; }
+.nav-links { display: flex; gap: 20px; list-style: none; margin: 0; padding: 0; }
+.nav-links a { color: white; text-decoration: none; }
+.nav-links a.active { text-decoration: underline; }
+.menu-toggle { display: none; font-size: 1.5rem; background: none; border: none; color: white; cursor: pointer; }
+#themeToggle { background: white; color: #0d5c3f; border: none; padding: 8px 12px; border-radius: 8px; cursor: pointer; }
+.hero { text-align: center; padding: 20px; }
+.hero img { border-radius: 12px; max-width: 800px; width: 100%; margin-top: 10px; }
+main { padding: 10px; }
+.card { background: white; margin: 15px auto; padding: 20px; border-radius: 12px; max-width: 900px; }
+.grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 15px; }
+.note-box { background: #eef7f2; padding: 15px; border-radius: 10px; }
+.note-box img { width: 100%; border-radius: 8px; }
+.btn-group { display: flex; flex-wrap: wrap; gap: 10px; }
+.btn { display: inline-block; background: #0d5c3f; color: white; padding: 10px 16px; border-radius: 8px; text-decoration: none; border: none; cursor: pointer; }
+input, select, textarea { width: 100%; padding: 10px; margin: 5px 0 15px; border: 1px solid #ccc; border-radius: 8px; }
+footer { text-align: center; padding: 20px; background: #222; color: white; }
+footer a { color: #aaffcc; }
+
+/* Dark Mode */
+body.dark { background: #1a1a1a; color: white; }
+body.dark .card { background: #333; color: white; }
+body.dark .note-box { background: #444; }
+
+/* Responsive - Mobile */
+@media (max-width: 700px) {
+  .grid { grid-template-columns: 1fr; }
+  .menu-toggle { display: block; }
+  .nav-links { display: none; flex-direction: column; width: 100%; }
+  .nav-links.show { display: flex; }
+  .navbar { flex-direction: column; align-items: flex-start; }
+}
